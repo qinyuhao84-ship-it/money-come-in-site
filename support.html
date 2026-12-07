@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money Come In 支持</title>
+<style>
+  :root {
+    --sky-top: #67bdff;
+    --sky-bottom: #2e7fd1;
+    --ink: #141b2e;
+    --cream: #fff3d6;
+    --gold: #ffc83d;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(180deg, var(--sky-top), var(--sky-bottom));
+    color: var(--cream);
+    font-family: -apple-system, "PingFang SC", "Noto Sans SC", sans-serif;
+    line-height: 1.75;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+  h1 {
+    font-size: 32px;
+    margin: 0 0 8px;
+    color: var(--gold);
+    text-shadow: 3px 3px 0 var(--ink);
+    letter-spacing: 1px;
+  }
+  .date { color: rgba(255, 243, 214, 0.75); margin-bottom: 40px; }
+  section {
+    background: rgba(20, 27, 46, 0.62);
+    border: 3px solid var(--ink);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 20px;
+  }
+  h2 { font-size: 19px; margin: 0 0 8px; color: var(--gold); }
+  p, li { font-size: 15px; }
+  ul { padding-left: 22px; margin: 8px 0 0; }
+  a { color: var(--gold); }
+  footer { margin-top: 48px; font-size: 13px; color: rgba(255, 243, 214, 0.7); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Money Come In 支持</h1>
+  <p class="date">桌面上的实时工资计分板</p>
+
+  <section>
+    <h2>快速上手</h2>
+    <ul>
+      <li>启动后，小卡片会出现在屏幕左下角，显示今天已经赚到的钱。</li>
+      <li>点菜单栏的金币图标，或用鼠标右键点卡片，可以打开设置、重置位置或退出。</li>
+      <li>设置里可以修改每日工资、上下班时间和午休时长，改动立即生效。</li>
+      <li>卡片可以拖动，位置会自动记住；双显示器之间也可以移动。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>常见问题</h2>
+    <p><strong>挂件不见了？</strong><br>
+    点菜单栏的金币图标 →「重置位置」，卡片会回到主屏左下角。如果菜单栏图标也被隐藏了，重新打开 App 即可恢复。</p>
+    <p><strong>开机自启没有生效？</strong><br>
+    打开设置里的「开机自启」后，macOS 可能要求你在「系统设置 &gt; 通用 &gt; 登录项与扩展」里允许 Money Come In。允许后即可生效。</p>
+    <p><strong>怎么退出？</strong><br>
+    菜单栏金币图标 →「退出 Money Come In」，或右键卡片 →「退出」。</p>
+    <p><strong>金额什么时候归零？</strong><br>
+    每天从上班时间开始累计，下班时定格为当日工资，第二天自动从零开始。开启「周末休息」后，周六周日不计数。</p>
+    <p><strong>数据会离开我的电脑吗？</strong><br>
+    不会。所有设置只保存在本机，App 不联网、不收集任何数据。详见
+    <a href="index.html">隐私政策</a>。</p>
+  </section>
+
+  <section>
+    <h2>联系开发者</h2>
+    <p>遇到问题、有功能建议或想反馈 bug，请在
+    <a href="https://github.com/qinyuhao84-ship-it/money-come-in-site/issues">GitHub Issues</a>
+    提交，我会尽快回复。</p>
+    <p>提交时请附上 macOS 版本、Money Come In 版本号（设置窗口底部）和问题描述。</p>
+  </section>
+
+  <footer>© 2026 Yuhao Qin. All rights reserved.</footer>
+</main>
+</body>
+</html>
